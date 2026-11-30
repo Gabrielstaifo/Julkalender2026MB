@@ -50,7 +50,7 @@
     quizDone: 'Jag har läst färdigt',
     quizTryAgain: 'Försök igen',
     quizReset: 'Nytt försök',
-    quizCorrect: 'Rätt svar!',
+    quizCorrect: 'Rätt svar!🎉',
     quizStarFull: 'Hel stjärna – rätt på första försöket',
     quizStarHalf: 'Halv stjärna – rätt efter flera försök',
     quizPlaceholder: 'Platshållare – ersätt med en riktig fråga.',
