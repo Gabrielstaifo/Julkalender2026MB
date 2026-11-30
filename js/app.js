@@ -17,7 +17,7 @@
   // All user-facing UI strings live in this single object.
   var UI = {
     skipToContent: 'Hoppa till innehållet',
-    intro: 'En läsning för varje dag i adventet, från 1 till 25 december.',
+    intro: 'En läsning för varje dag under julfastan, från 1 till 25 december.',
     introSim: 'Testversion: en läsning per dag, 23–30 november.',
     subtitle: 'Mor Baselios gruppen',
     sayingTitle: 'Visdomsord från kyrkofäderna',
